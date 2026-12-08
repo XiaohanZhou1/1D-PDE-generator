@@ -2,6 +2,8 @@
 
 This repository generates reproducible 1D PDE spectral problems and checks their labels with family-specific solvers and certificates. The resumable batch supports A1, B3, C2, D2, E3, F3 and F4. The A5 travelling-wave workflow uses the bundled twstab 2.18.0 solver and its fixed-speed unfolding and continued-origin contour. [Bundled solver and provenance](solver/UPSTREAM.md)
 
+**Integrating with a Lean proof pipeline?** The [English integration guide](docs/lean-integration.md) shows how to generate a batch, send blind tasks to the prover and keep the solver evidence with the evaluator.
+
 ## Run a small batch
 
 With the dependencies installed, run the checked-in public example from the repository root:
